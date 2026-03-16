@@ -1,0 +1,87 @@
+    /* Navigation */
+
+#navbar{
+    flex-direction: column;
+}
+
+#navbar::before{
+    height:120px;
+    position: absolute;
+}
+
+#navbar ul li a{
+    font-size: 1rem;
+    padding:0px 7px;
+    padding-bottom: 8px;
+}
+
+    /* Home section */
+
+.home{
+    height: 360px;
+    padding: 3px 70px;
+}
+
+.home::before{
+    height: 489px;
+}
+
+.home p{
+    font-size: 0.65rem;
+}
+
+.home h1{
+    font-size: 2.3rem;
+}
+
+    /* services section */
+
+#services{
+    flex-direction: column;
+}
+
+#services .box img{
+    height:125px;
+}
+
+    /* clients section */
+
+#clients{
+    flex-wrap: wrap;
+}
+
+.client-item{
+    padding: 5px;
+    margin:1px;
+}
+
+#clients img{
+    width:80px;
+    height: auto;
+    padding: 5px;
+}
+
+    /* contact section */
+
+
+    /* footer */
+
+    /* utility classes */
+
+.h-primary{
+    font-size: 2rem;
+}
+
+.h-secondary{
+    font-size: 1.5rem;
+}
+
+.btn{
+    font-size: 0.7rem;
+    padding: 2px 7px;
+    margin: 10px 0px;
+}
+
+p{
+    font-size: 1rem;
+}
